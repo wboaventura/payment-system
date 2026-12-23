@@ -49,4 +49,8 @@ jobs:
           MAIL_PASSWORD: ci-password
           ADMIN_EMAIL: admin@teste.com
           ADMIN_PASSWORD: admin-password
+          CLIENT_ID: ci-client-id
+          CLIENT_SECRET: ci-client-secret
+          PIX_KEY: ci-pix-key
+          SANDBOX: "true"
         run: ./mvnw clean verify
