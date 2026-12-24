@@ -22,10 +22,14 @@ public class MailService {
     @Value("${app.verify-url}")
     private String verifyURL;
 
+    @Value("${spring.mail.username}")
+    private String fromAddress;
+
     public void sendVerificationEmail(User user) throws MessagingException, IOException {
 
+
+
         String toAddres = user.getEmail();
-        String fromAddres = "willianboaventura307@gmail.com";
         String senderName = "Boaventura-Pay";
         String subject = "Por favor verifique sua conta";
 
@@ -36,7 +40,7 @@ public class MailService {
         MimeMessage message = emailSender.createMimeMessage();
         MimeMessageHelper helper = new MimeMessageHelper(message);
 
-        helper.setFrom(fromAddres, senderName);
+        helper.setFrom(fromAddress, senderName);
         helper.setTo(toAddres);
         helper.setSubject(subject);
 
