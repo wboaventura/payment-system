@@ -12,7 +12,7 @@ API REST de autenticação de usuários e cobranças PIX, feita com Java e Sprin
 
 ## Tecnologias
 
-Java 17 · Spring Boot 4.1 · Spring Security · Spring Data JPA · PostgreSQL · Flyway · Docker · JUnit 5 · Mockito · SDK Efí
+Java 17 · Spring Boot 4.1 · Spring Security · Spring Data JPA · PostgreSQL · Flyway · Swagger (springdoc) · Docker · JUnit 5 · Mockito · SDK Efí
 
 ## Como rodar
 
@@ -54,6 +54,15 @@ docker compose up -d
 ```
 
 A API fica em `http://localhost:8080`. O Flyway cria as tabelas na inicialização.
+
+## Documentação (Swagger)
+
+Com a aplicação rodando, acesse:
+
+- Swagger UI: http://localhost:8080/swagger-ui/index.html
+- Especificação OpenAPI: http://localhost:8080/v3/api-docs
+
+Para testar as rotas protegidas, faça o login, clique em **Authorize** e cole o token (sem o prefixo `Bearer`).
 
 ## Rotas
 
