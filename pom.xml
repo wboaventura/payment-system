@@ -20,6 +20,7 @@
 		<lombok.version>1.18.36</lombok.version>
 		<efi.version>1.0.3</efi.version>
 		<json.version>20231013</json.version>
+		<docs.swagger>3.2.1</docs.swagger>
 	</properties>
 
 	<dependencies>
@@ -95,6 +96,14 @@
 			<groupId>org.flywaydb</groupId>
 			<artifactId>flyway-database-postgresql</artifactId>
 			<scope>runtime</scope>
+		</dependency>
+
+		<!-- Dependências de swagger -->
+
+		<dependency>
+			<groupId>org.springdoc</groupId>
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+			<version>${docs.swagger}</version>
 		</dependency>
 
 		<!-- Dependências de Teste (Spring Boot 4) -->
